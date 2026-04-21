@@ -1,0 +1,609 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.cabeçalho{
+
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    width: 100%;
+    position: sticky;
+    top: 0px;
+    margin-left: 0px;
+    height: 100px;
+    z-index: 2;
+
+}
+#logo{
+    position: relative;
+    left: 14px;
+    height: 75px;
+    padding-left : 110px;
+    padding-right : 110px;
+}
+li{
+     font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2px;  
+    padding: 30px;
+    display: inline-block;
+    font-size: 12px;
+}
+
+ul{
+    padding: 0px;
+}
+section#sec1{
+    background-image: url("https://preview.colorlib.com/theme/rooftop/img/header-bg.png") ;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    height: 750px;
+}
+hr{
+    border: 1px solid #fff;
+    margin: 20px auto;
+}
+h1.inicicio{
+    font-family: 'Playfair Display';
+    letter-spacing: 6px;  
+    padding-top: 240px;
+    display: inline-block;
+    font-size: 80px;
+    color: #fff;
+    margin-bottom: 0px;
+    font-weight: normal
+
+
+}
+hr{
+    width: 400px;
+}
+p#inicio{
+      font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;  
+    color : #fff;
+     font-size: 20px;
+}
+a{  
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+a:hover{
+    color: #c49b63;
+}
+
+h1#titulo{
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 4px;  
+    display: inline-block;
+    font-size: 60px;
+    color: #000;
+    font-weight: normal;
+    margin: 0%;
+    text-align: left;
+    
+
+}
+p#ppp{
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;  
+    color : #000;
+     font-size: 13px;
+     text-align: left;
+     position: relative;
+     left: 40px;
+}
+#sec02 { 
+    width: 60%;
+    margin: 50px auto;
+    margin-top: 0px;
+     text-align: center;
+}
+
+.esquerdo {
+    width: 49%;
+    display: inline-block;
+    position: relative;
+    right: 100px;
+    top: 110px;
+   
+   
+}
+
+.direito {
+    width: 49%;
+    display: inline-block;
+    height: 1175px;
+    vertical-align: middle;
+    margin-right: 13px;
+}
+
+.pepepe {
+height: 1140px;
+width: 620px;
+ padding-top: 100px;
+ text-align: center;
+font-size: 25px;
+  background-color: #faf5f0;
+position: relative;
+   right: 50px;
+              
+    }
+
+.car1 { 
+ font-size: 14px;
+ font-family: "Roboto", sans-serif;
+}
+
+.menus{ 
+    margin-top: 120px;
+}
+
+.car2 { 
+ font-size: 14px;
+ font-family: "Roboto", sans-serif;
+}
+
+.bebidas { 
+    margin-top: 120px;
+}
+
+.car3 { 
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+}
+
+
+.pripri {
+      letter-spacing: 2px;
+    display: inline-block;
+    padding-bottom: 5px;
+               text-transform: uppercase;
+    font-style: italic;
+                border-bottom: 2px solid #ccc;
+}
+.menus{
+    display: inline-block;
+             border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+             text-transform: uppercase;
+              letter-spacing: 2px;
+     font-style: italic;          
+}
+.bebidas{
+     display: inline-block;
+             border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+             text-transform: uppercase;
+              letter-spacing: 2px;
+     font-style: italic;        
+}
+
+#btn{
+    position: relative;
+    top: 50px;
+    left: 35px;
+    background-color: #c49b63;
+    color: rgb(255, 255, 255);
+    border: solid 1px #c49b63;
+    padding: 10px 20px;
+    font-size: 17px;
+    cursor: pointer;
+    height: 50px;
+    width: 200px;
+}
+#btn:hover{
+  background-color: rgb(255, 255, 255);
+    color: #c49b63;
+    opacity: 0.8;
+
+    
+}
+.galerias_nhaminhami{
+    position: relative;
+    left: 220px;
+    bottom: 70px;
+}
+.salmao{
+    display: inline-block;
+    margin: 10px;
+    position: relative;
+    bottom: 50px;
+    right: 17px;
+}
+.massa{
+    display: inline-block;
+    margin: 10px;
+    position: relative;
+    top: 60px;
+    left: -15px;
+}
+.docinho{
+    display: inline-block;
+    margin: 10px;
+    position: relative;
+    bottom: 50px;
+    left: 80px;
+
+}
+.peixe{
+    display: inline-block;
+    margin: 10px;
+    position: relative;
+    top: 60px;
+    left: 82px;
+}
+
+
+
+
+.sec04{
+    position: relative;
+    top: 0px;
+}
+.organização{
+    align-items: center;
+    display: flex;
+   
+}
+.textinho{
+    margin-left: 50px;
+}
+
+.formulario {
+  position: relative;
+  width: 60%;
+  top: 130px;
+  
+}
+
+.itens {
+  width: 640px;
+  background-color: #faf5f0;
+  padding: 40px;
+  margin: auto;
+  padding-top: 150px;
+  padding-bottom: 300px;
+  
+}
+
+.itens input[type="text"],
+.itens input[type="tel"],
+.itens input[type="email"] {
+  width: 615px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: white;
+  font-size: 14px;
+  box-sizing: border-box;
+  border: 0.1px solid #faf5f0;
+  height: 40px;
+}
+input[type="date"]{
+  width: 300px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: white;
+  font-size: 14px;
+  box-sizing: border-box;
+  border: 0.1px solid #faf5f0;
+  height: 40px;
+}
+#tamanho{
+    width: 300px;
+    padding: 12px;
+    margin-bottom: 12px;
+    background-color: white;
+    font-size: 14px;
+    box-sizing: border-box;
+    border: 0.1px solid #faf5f0;
+    height: 40px;
+}
+.itens select{
+  width: 300px;
+  padding: 12px;
+  margin-bottom: 12px;
+  background-color: white;
+  font-size: 14px;
+  box-sizing: border-box;
+  border: 0.1px solid #faf5f0;
+  height: 40px;
+}
+.itens textarea{
+  width: 630px;
+  padding: 15px;
+  padding-bottom: 150px;
+  margin-bottom: 12px;
+  background-color: white;
+  font-size: 14px;
+    box-sizing: border-box;
+    border: 0.1px solid #faf5f0;
+    height: 40px;
+}
+.linha {
+  display: flex;
+  gap: 15px;
+}
+
+#btn2{
+    position: relative;
+    top: 70px;
+    left: 410px;
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+    border: solid 1px #000000;
+    padding: 12px 40px;
+    font-size: 17px;
+    cursor: pointer;
+}
+#btn2:hover{
+  background-color: rgb(255, 255, 255);
+    color: #c49b63;
+    opacity: 0.8;
+
+    
+}
+
+input[type="text"]:focus, 
+input[type="date"]:focus,
+input[type="tel"]:focus,
+input[type="email"]:focus,
+#tamanho:focus {
+    border-color: #c49b63;
+    outline: none;
+}
+.itens textarea:focus {
+    border-color: #c49b63;
+    outline: none;
+}
+.titulo2{
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 4px;  
+    display: inline-block;
+    font-size: 60px;
+    color: #000;
+    font-weight: normal;
+    margin: 0%;
+    text-align: left;
+    align-items: center;
+    justify-content: center;
+}
+.ppp2{
+     font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;  
+    color : #000;
+     font-size: 13px;
+     text-align: left;
+    
+}
+.organização2{
+       align-items: center;
+        display: flex;
+         justify-content: center;
+          position: relative;
+          left: 350px;
+           width: 60%;
+            top: 130px;
+} 
+.chef{
+    position: relative;
+    bottom: 130px;
+    left: -90px;
+    padding-left: 320px;
+    display: inline-block;
+}
+.paralelepipedo{
+    font-family: 'Times New Roman', 
+    Times, serif; font-size: 55px; 
+    text-transform: uppercase; 
+    letter-spacing: 10px; 
+    line-height: 1.1; 
+    margin-bottom: 30px;
+}
+.ppp3{
+     color: #777;
+     font-size: 14px; 
+     line-height: 1.5; 
+     margin: 0;
+}
+.sec06{
+    justify-content: center;
+    display: flex;
+    position: relative;
+    top: 100px;
+
+}
+.textinho3{
+     font-family: 'Playfair Display', serif;
+    background-color: #faf5f0;
+    opacity: 0.7;
+    z-index: 1;
+    width: 400px;
+    height: 200px;
+    position: relative;
+    top: -300px;
+    right: -340px;
+    text-align: center;
+}
+#secc{
+    max-width: 650px; 
+    font-family: sans-serif;
+    position: relative;
+  
+   
+}
+#hr2{
+color: #000000;
+width: 200px;
+}
+.sec07{
+    display: flex;
+    position: relative;
+    top: 100px;
+     justify-content: center;
+}
+.textinho4{
+     font-family: 'Playfair Display', serif;
+    background-color: #faf5f0;
+    width: 400px;
+    height: 200px;
+    position: relative;
+    top: -300px;
+    left: -340px;
+    text-align: center;
+}
+#sec08{
+    display: flex;
+    position: relative;
+    top: 200px;
+     justify-content: center;
+     left: 100px;
+}
+.organização5{
+       align-items: center;
+        display: flex;
+         justify-content: center;
+          position: relative;
+          left: 350px;
+           width: 60%;
+            top: -180px;
+           
+} 
+.paralelepipedo2{
+    font-family: 'Times New Roman', Times, serif;
+     font-size: 45px; 
+    text-transform: uppercase; 
+    letter-spacing: 10px; 
+    line-height: 1.1; 
+    margin-bottom: 30px;
+    position: relative;
+    top: 100px;
+    right: 50px;
+}
+.ppp5{
+     font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;  
+    color : #000;
+     font-size: 13px;
+     text-align: left;
+    
+}
+#google{
+    position: relative;
+    right: 230px;
+    top: 50px;
+}
+
+
+
+
+
+.rooft {
+  background-color: #04091e;
+  padding: 150px 0;
+  margin-top: 15%;
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  
+}
+
+
+.nl {
+  font-size: 18px;
+  color: white;
+  margin-bottom: 20px;}
+ .ttp {
+  font-size: 18px;
+  color: white;
+  margin-bottom: 20px;}
+.kkc{
+  font-size: 18px;
+  color: white;
+  margin-bottom: 20px;}
+.ff{
+  font-size: 18px;
+  color: white;
+  margin-bottom: 20px;}
+.rs{
+  font-size: 18px;
+  color: white;
+  margin-bottom: 20px;}
+
+
+
+
+
+
+.txtnl {
+  color: #888;
+  font-size: 14px;
+}
+
+ .txtttp {
+  color: #888;
+  font-size: 14px;
+}
+ .txtkkc {
+
+  color: #888;
+  font-size: 14px;
+}
+ .txtff {
+  color: #888;
+  font-size: 14px;
+}
+ .txtrs{
+  color: #888;
+  font-size: 14px;
+}
+
+button {
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+  display: block;
+  margin-bottom: 10px;
+}
+
+button:hover {
+  color: #ad9966;
+}
+
+.txtf {
+  position: absolute;
+  color: #888;
+  font-size: 14px;
+  margin-top: 10%;
+  left: 23%;
+}
+
+.txtf span,
+.txtf a {
+  color: #ad9966;
+  text-decoration: none;
+}
+
+.nl p {
+  color: #888;
+}
+
+.nl input {
+  padding: 13px;
+  border: 1px solid #333;
+  background: transparent;
+  color: #888;
+}
+
+.nl button {
+  margin-top: -42px;
+  margin-left: 200px;
+  padding: 13px;
+  background-color: #ad9966;
+  color: white;
+}
